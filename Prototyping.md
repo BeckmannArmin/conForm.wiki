@@ -10,3 +10,9 @@
 ### Border color:
 The default border utility applies a solid, 1px border, with a default grayish color.
 - ![#eee](https://via.placeholder.com/15/eee/000000?text=+) `#eee`
+### Box shadow:
+Box shadows are used to make content appear elevated.
+- `box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);`
+### Text color
+The colors provided here **don´t** pass accessibility standards currently, but will be updated in the future. Should be used with caution.
+- ![#4a4a4a](https://via.placeholder.com/15/4a4a4a/000000?text=+) `#4a4a4a`
