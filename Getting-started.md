@@ -36,30 +36,34 @@ Laravel documentation is available [here](https://laravel.com/docs/8.x)
 ##Edit Configuration-Files:
   ## .env
   ### mysql database
-`DB_CONNECTION=mysql
+```DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=<the name of your database>
 DB_USERNAME=root
 DB_PASSWORD=
-`
+```
 ### Mail service
-`
+```
 MAIL_MAILER=smtp
 MAIL_HOST=smtp.mailtrap.io
 MAIL_PORT=2525
 MAIL_USERNAME=<your username>
 MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
-`
+```
 
 ### Pusher
-`
+First, you will need to change your broadcast driver to pusher in your .env file:
+```BROADCAST_DRIVER=pusher```
+Next, you should configure your Pusher Channels credentials. An example Pusher Channels configuration is already included in the **config/broadcasting.php** configuration file, allowing you to quickly specify your key, secret, and application ID. Typically, these values should be set via the **PUSHER_APP_KEY**, **PUSHER_APP_SECRET**, and **PUSHER_APP_ID** environment variables:
+```
 PUSHER_APP_ID=anyid
 PUSHER_APP_KEY=anykey
 PUSHER_APP_SECRET=anysecret
 PUSHER_APP_CLUSTER=mt1
-`
+```
+
 Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
 
 
