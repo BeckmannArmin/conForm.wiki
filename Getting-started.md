@@ -33,46 +33,35 @@ php artisan serve & npm run watch
 ```
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
-+ Edit Configuration-Files:
+##Edit Configuration-Files:
+  ## .env
+  ### mysql database
+`DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=<the name of your database>
+DB_USERNAME=root
+DB_PASSWORD=
+`
+### Mail service
+`
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=<your username>
+MAIL_PASSWORD=<your password>
+MAIL_ENCRYPTION=tls
+`
 
-  + Backend:
-    Copy `.env.bkup` to `.env` in the same folder and change its contents to match your configuration
-  + Frontend:
-    Edit `.env.development` & `.env.production` to match your Configuration
-    + `.env.development` is used, when the app is started via `npm start`
-    + `.env.production` is used, when the app is built using `npm run-script build`
+### Pusher
+`
+PUSHER_APP_ID=anyid
+PUSHER_APP_KEY=anykey
+PUSHER_APP_SECRET=anysecret
+PUSHER_APP_CLUSTER=mt1
+`
+Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
 
-  Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
-
-+ Start Dev-Version:
-  Run `npm start` in the directories for backend and frontend in two separate Terminals. When you get Errors with MacOS see this [Known-Issues](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Known-Issues).
-
-+ Optimized Production Build:
-
-  + Frontend:
-
-    Run  `npm run-script build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
-
-  + Backend:
-
-    Run `npm run-script babel-node`
-
-+ <u>**Note:**</u> In Linux you can use `screen` to run the project, without killing the process, when leaving the terminal
-
-
-```shell
-screen
-cd ./...../frontend
-npx serve build -l PORT
-
-ctrl+a, ctrl+d (to detach from screen)
-
-screen
-cd ./...../backend
-npm start
-
-ctrl+a, ctrl+d (to detach from screen)
-```
 
 ## Visual Studio Code
 ### Package manager:
