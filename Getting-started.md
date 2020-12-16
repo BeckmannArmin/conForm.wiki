@@ -31,7 +31,7 @@ php artisan passport:install
 php artisan storage:link
 php artisan serve & npm run watch
 ```
-Swagger API Documentation is available under http://localhost:BackendPort/api-docs/
+Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
 + Edit Configuration-Files:
 
