@@ -65,6 +65,7 @@ PUSHER_APP_CLUSTER=mt1
 ```
 
 Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
+If you still run into problems setting up your **.env** file you can take a look of this one here:
 
 
 ## Visual Studio Code
