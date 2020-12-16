@@ -13,6 +13,7 @@ In order to simplify the creation of a concept paper, a web application should b
 - [ ] Containerization via Docker
 
 ##### Nice to have features:
+- [ ] A dark mode (yes we know it should be our top priority as a developer ;) )
 - [ ] Dashboard of all forms
 - [ ] Guest access
 - [ ] Responsive design
