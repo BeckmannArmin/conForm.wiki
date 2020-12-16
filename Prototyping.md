@@ -16,6 +16,7 @@ Box shadows are used to make content appear elevated.
 ### Text color
 The colors provided here **don´t** pass accessibility standards currently, but will be updated in the future. Should be used with caution.
 - ![#4a4a4a](https://via.placeholder.com/15/4a4a4a/000000?text=+) `#4a4a4a`
+- ![#7a7780](https://via.placeholder.com/15/7a7780/000000?text=+) `#7a7780`
 ### Link colors
 Base link styles turn links blue and apply an underline on hover.
 - ![#1c1e21](https://via.placeholder.com/15/1c1e21/000000?text=+) `#1c1e21`
