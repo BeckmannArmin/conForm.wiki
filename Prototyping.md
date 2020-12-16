@@ -31,9 +31,3 @@ Base link styles turn links blue and apply an underline on hover.
 ### Text color
 The colors provided here **don´t** pass accessibility standards currently, but will be updated in the future. Should be used with caution.
 - ![#EBEDF0](https://via.placeholder.com/15/EBEDF0/000000?text=+) `#EBEDF0`
-### Link colors
-Base link styles turn links blue and apply an underline on hover.
-- ![#1c1e21](https://via.placeholder.com/15/1c1e21/000000?text=+) `#1c1e21`
-
-
-
