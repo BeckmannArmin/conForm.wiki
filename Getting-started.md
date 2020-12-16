@@ -17,30 +17,19 @@ It may work with older versions, but it was never tested with any other versions
 	+ `docker-compose build`
 	+ `docker-compose up -d`
 
-#### Setup with Docker (only Database)
-
-Setup Docker on your machine and run these commands:
-
-+ `cd docker/development`
-+ `docker-compose up -d`
-
-This will only setup the needed database and expose it on port`5432`.
-
-It may be beneficial if you want to run Front- and Backend directly from your terminal without going through the hassle of setting up postgres.
-
 #### Setup without Docker
 
-+ Create the Postgres-DB with the provided Script [here](./resources/database.sql)
++ Create the MySQL database with the provided Script [here](./resources/database.sql)
 + Install Node-Dependencies
 
-```shell
-cd backend/
+```terminal
+cd ..\conForm
 npm install
-npm start
-
-cd ../frontend/
-npm install
-npm start
+composer install/update
+php artisan migrate
+php artisan passport:install
+php artisan storage:link
+php artisan serve & npm run watch
 ```
 Swagger API Documentation is available under http://localhost:BackendPort/api-docs/
 
