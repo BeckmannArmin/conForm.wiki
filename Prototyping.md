@@ -21,3 +21,11 @@ The colors provided here **don´t** pass accessibility standards currently, but 
 Base link styles turn links blue and apply an underline on hover.
 - ![#1c1e21](https://via.placeholder.com/15/1c1e21/000000?text=+) `#1c1e21`
 
+***
+## Dark mode
+### Background colors
+- ![#20232a](https://via.placeholder.com/15/20232a/000000?text=+) `#20232a`
+- ![#121212](https://via.placeholder.com/15/121212/000000?text=+) `#121212`
+
+
+
