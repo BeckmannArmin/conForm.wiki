@@ -33,9 +33,12 @@ php artisan serve & npm run watch
 ```
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
-##Edit Configuration-Files:
+## Edit Configuration-Files:
   ## .env
   ### mysql database
+Laravel makes connecting with databases and running queries extremely simple. The database configuration file is `app/config/database.php`.
+In this file you may define all of your database connections, as well as specify which connection should be used by default.
+Laravel supports four database systems: MySQL, Postgres, SQLite, and SQL Server.
 ```DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
@@ -44,6 +47,12 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 ### Mail service
+This example covers the usage with **mailtrap.io**. If you want to use gmail as your main driver you have to update the `.env` file to match your credentials:
+```
+MAIL_USERNAME = your-gmail-username
+MAIL_PASSWORD = your-application-specific-password`
+```
+
 ```
 MAIL_MAILER=smtp
 MAIL_HOST=smtp.mailtrap.io
@@ -63,11 +72,6 @@ PUSHER_APP_KEY=anykey
 PUSHER_APP_SECRET=anysecret
 PUSHER_APP_CLUSTER=mt1
 ```
-
-Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
-If you still run into problems setting up your **.env** file you can take a look of this one here:
-
-
 ## Visual Studio Code
 ### Package manager:
 * Package Manager: [NPM and NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
