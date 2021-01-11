@@ -62,15 +62,6 @@ MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
 
-### Pusher
-First, you will need to change your broadcast driver to pusher in your .env file:
-```BROADCAST_DRIVER=pusher```
-Next, you should configure your Pusher Channels credentials. An example Pusher Channels configuration is already included in the **config/broadcasting.php** configuration file, allowing you to quickly specify your key, secret, and application ID. Typically, these values should be set via the **PUSHER_APP_KEY**, **PUSHER_APP_SECRET**, and **PUSHER_APP_ID** environment variables:
-```
-PUSHER_APP_ID=anyid
-PUSHER_APP_KEY=anykey
-PUSHER_APP_SECRET=anysecret
-PUSHER_APP_CLUSTER=mt1
 ```
 ## Visual Studio Code
 ### Package manager:
