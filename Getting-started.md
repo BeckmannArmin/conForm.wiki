@@ -70,7 +70,7 @@ MAIL_ENCRYPTION=tls
 ```
 ## Visual Studio Code
 ### Package manager:
-* Package Manager: [NPM and NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+*Package Manager: [NPM and NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 
 ### VS Code:
-* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+*[Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
