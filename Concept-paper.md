@@ -1,7 +1,7 @@
 # conForm
 
 ### Basic idea of the application
-In order to simplify the creation of a concept paper, a web application should be developed that will replace the conventional download, fill in, edit and upload again of each paper. Each group should have the opportunity to work on the their concept paper in their own session. Access should be guaranteed via user authetification and join codes.
+In order to simplify the creation of a concept paper, a web application should be developed that will replace the conventional download, fill in, edit and upload again of each paper. Each group should have the opportunity to work on the their concept paper in their own session. Access should be guaranteed via user authentification and join codes.
 
 ### Features
 ##### Must-have features:
