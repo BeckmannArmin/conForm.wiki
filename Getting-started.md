@@ -31,6 +31,14 @@ php artisan passport:install
 php artisan storage:link
 php artisan serve & npm run watch
 ```
+
++ `npm install`: Host of Database. Most likely `localhost`
++ `composer install/update`: Name of your Database. If you use our Docker-Image, this will be `conform`
++ `php artisan migrate`, Passport's service provider registers its own database migration directory, so you should migrate your database after installing the package. The Passport migrations will create the tables your application needs to store OAuth2 clients and access tokens.
++ `php artisan passport:install`: Next, you should execute the passport:install Artisan command. This command will create the encryption keys needed to generate secure access tokens.
++ `php artisan storage:link`: To make your uploaded files accessible from the web, you should create a symbolic link from public/storage to storage/app/public with the artisan command
++ `php artisan serve & npm run watch`: Typically, you may use a web server such as Apache or Nginx to serve your Laravel applications. If you are on PHP 5.4+ and would like to use PHP's built-in development server, you may use the serve Artisan command
+
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
 ## Edit Configuration-Files:
