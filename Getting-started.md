@@ -67,7 +67,6 @@ MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
 
-```
 ## Visual Studio Code
 ### Package manager:
 *  Package Manager: [NPM and NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
