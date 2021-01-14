@@ -26,7 +26,7 @@ It may work with older versions, but it was never tested with any other versions
 cd ..\conForm
 npm install
 composer install/update
-php artisan migrate --seed
+php artisan migrate **--seed**
 php artisan passport:install
 php artisan storage:link
 php artisan serve & npm run watch
