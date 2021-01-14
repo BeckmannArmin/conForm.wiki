@@ -37,7 +37,20 @@ php artisan migrate --seed
 ```
 instead and inserting an admin user into the database by default.
 
-A seeder class only contains one method by default: **run**. This method is called when the **db:seed** Artisan command is executed. Within the run method, you may insert data into your database however you wish.
+A seeder class only contains one method by default: **run**. This method is called when the **db:seed** Artisan command is executed. Within the run method, you may insert data into your database however you wish. 
+
+```
+public function run()
+    {
+        User::create([
+            'name' => 'Armin',
+            'email' => 'Test@test.com',
+            'password' => bcrypt('password'),
+            'role' => 'adminstrator'
+        ]);
+    }
+```
+
 
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
