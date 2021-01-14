@@ -26,11 +26,19 @@ It may work with older versions, but it was never tested with any other versions
 cd ..\conForm
 npm install
 composer install/update
-php artisan migrate **--seed**
+php artisan migrate
 php artisan passport:install
 php artisan storage:link
 php artisan serve & npm run watch
 ```
+Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
+```
+php artisan migrate --seed
+```
+instead and inserting an admin user into the database by default.
+
+A seeder class only contains one method by default: **run**. This method is called when the **db:seed** Artisan command is executed. Within the run method, you may insert data into your database however you wish.
+
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
 ## Edit Configuration-Files:
