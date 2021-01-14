@@ -5,7 +5,7 @@ Welcome to the laravel-conForm wiki!
 #### Technical Stuff
 
 - [Setup Guide](./Getting-started)
-- [Used Technologies](./Used-Technologies)
+- [Used Technologies](./Used-technologies)
 - [Documentation](./Documentation)
 
 #### Misc.
