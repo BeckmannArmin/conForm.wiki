@@ -19,14 +19,18 @@ It may work with older versions, but it was never tested with any other versions
 
 #### Setup without Docker
 
-+ Create the MySQL database with the provided Script [here](./resources/database.sql)
++ Create the MySQL database by running the artisan command:
+```
+php artisan migrate --seed
+```
+
 + Install Node-Dependencies
 
 ```terminal
 cd ..\conForm
 npm install
 composer install/update
-php artisan migrate
+php artisan migrate --seed
 php artisan passport:install
 php artisan storage:link
 php artisan serve & npm run watch
