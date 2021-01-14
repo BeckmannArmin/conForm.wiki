@@ -19,11 +19,7 @@ It may work with older versions, but it was never tested with any other versions
 
 #### Setup without Docker
 
-+ Create the MySQL database by running the artisan command:
-```
-php artisan migrate --seed
-```
-
++ Create the MySQL database
 + Install Node-Dependencies
 
 ```terminal
