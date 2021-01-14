@@ -10,7 +10,7 @@ Welcome to the laravel-conForm wiki!
 
 #### Misc.
 
-- [Konzeptpapier](./Konzeptpapier)
+- [Concept paper](./Concept-paper)
 - [Prototyping](./Prototyping)
 
 # Team
