@@ -89,6 +89,7 @@ MAIL_USERNAME=<your username>
 MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
+[Here](https://mailtrap.io/how-it-works) are the docs.
 
 ## Visual Studio Code
 ### Package manager:
