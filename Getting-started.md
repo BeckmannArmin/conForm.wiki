@@ -89,7 +89,7 @@ MAIL_USERNAME=<your username>
 MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
-[Here](https://mailtrap.io/how-it-works) are the docs.
+[Mailtrap](https://mailtrap.io/how-it-works) documentation is available here.
 
 ## Visual Studio Code
 ### Package manager:
