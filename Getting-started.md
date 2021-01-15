@@ -60,13 +60,15 @@ Laravel documentation is available [here](https://laravel.com/docs/8.x)
 Laravel makes connecting with databases and running queries extremely simple. The database configuration file is `app/config/database.php`.
 In this file you may define all of your database connections, as well as specify which connection should be used by default.
 Laravel supports four database systems: MySQL, Postgres, SQLite, and SQL Server.
-```DB_CONNECTION=mysql
+```
+DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=<the name of your database>
 DB_USERNAME=root
 DB_PASSWORD=
 ```
++ `DB_CONNECTION` : The adapter we are using for our project. By default Laravel queues mysql if no other adapter is specified. You may specify it in your **/config/database.php** file
 + `DB_HOST`: Host of Database. Most likely `localhost`
 + `DB_NAME`: Name of your Database. If you use our Docker-Image, this will be `conform`
 + `DB_USERNAME`, `DB_PASSWORD`: Username & Password of the Database
