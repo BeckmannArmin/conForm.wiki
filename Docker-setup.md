@@ -69,11 +69,3 @@ Solution: Restart cluster. Settings in the .env file are only read on start.
 Put down XAMPP and everything that is not for Docker, then restart the Docker daemon in your Windows control panel.
 After that bring up the containers with `docker-compose up -d`
 
-
-
-
-
-
-
-
-
