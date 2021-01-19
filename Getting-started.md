@@ -18,7 +18,7 @@ It may work with older versions, but it was never tested with any other versions
 + `docker-compose up -d`
 
 ___
-| :exclamation:  Giving permissions to /storage/logs and /storage/framework   |
+| :exclamation:  You have to give permissions to /storage/logs and /storage/framework   |
 |-----------------------------------------|
 
    ## For Ubuntu users:
