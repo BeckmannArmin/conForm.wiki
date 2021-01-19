@@ -18,8 +18,8 @@ It may work with older versions, but it was never tested with any other versions
 ___
   **Giving permissions to /storage/logs and /storage/framework**
    ## For Ubuntu users:
-    + `chmod 777 -R  storage/logs`
-    + `chmod 777 -R  storage/framework`
+    `chmod 777 -R  storage/logs`
+    `chmod 777 -R  storage/framework`
  
    ## For Windows users:
 
