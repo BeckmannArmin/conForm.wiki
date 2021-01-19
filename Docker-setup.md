@@ -19,11 +19,15 @@ There you’ll see all users having permissions on that file/folder and what the
 everyone. It should be under _\laravel-conForm\storage_
 
 
-5.	Installing composer dependencies:
+5. Installing composer dependencies:
 
 `docker exec -it -u 0 laravel composer install`
 
-6.	Installing migrations
+6. Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command
+
+
+
+7.	Installing migrations
 
 `docker exec -it -u 0 laravel php artisan migrate:install`
 
@@ -33,14 +37,14 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ![migrate refresh seed](https://user-images.githubusercontent.com/40383183/105009326-9f2c0f80-5a3a-11eb-9a2e-f689b7fb4fda.png)
 
-7. Installing Passport
+8. Installing Passport
 
 `docker exec -it -u 0 laravel php artisan passport:install`
 
 
 ![passport](https://user-images.githubusercontent.com/40383183/105009330-a05d3c80-5a3a-11eb-9889-6578c7e8adb3.png)
 
-8. Go to http://localhost or http://PUBLIC_SERVER_IP_ADDRESS
+9. Go to http://localhost or http://PUBLIC_SERVER_IP_ADDRESS
 
 ![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
 
