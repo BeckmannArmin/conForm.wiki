@@ -22,6 +22,8 @@ It may work with older versions, but it was never tested with any other versions
   + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
   + `docker exec -it -u 0 laravel php artisan passport:install`
   + `go to: http://localhost`
+
+A detailed setup guide with docker can be found [here](/Docker-setup)
 #### Setup without Docker
 
 + Create the MySQL database
