@@ -6,10 +6,18 @@
 
 `docker-compose up -d`
 
-4.	Giving permissions to storage/logs and storage/framework
+4.1	Giving permissions to storage/logs and storage/framework for Ubuntu users
 
 `chmod 777 -R  storage/logs`
 `chmod 777 -R  storage/framework`
+
+4.2	Giving permissions to storage/logs and storage/framework for Window users
+
+If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
+file/folder you want to change permissions for, go to _Properties _and then _Security_.
+There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
+everyone. It should be under _\laravel-conForm\storage_
+
 
 5.	Installing composer dependencies:
 
