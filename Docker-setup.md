@@ -52,17 +52,17 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ## Troubleshooting
 
-Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
+* Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
 Solution:
 
 Run `php artisan key:generate` to update APP_KEY on .env, then restart the container `docker-compose restart`
 
-Problem: Changes to .env file apparently ignored by laravel
+* Problem: Changes to .env file apparently ignored by laravel
 Solution: Restart cluster. Settings in the .env file are only read on start.
 
 `docker-compose restart`
 
-Restarting the Docker daemon should resolve most of the issues. If it´s not try the following:
+* Restarting the Docker daemon should resolve most of the issues. If it´s not try the following:
 Put down XAMPP and everything that is not for Docker, then restart the Docker daemon in your Windows control panel.
 After that bring up the containers with `docker-compose up -d`
 
