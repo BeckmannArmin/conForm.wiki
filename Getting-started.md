@@ -15,7 +15,8 @@ It may work with older versions, but it was never tested with any other versions
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
   + `docker-compose up -d`
-  > **Giving permissions to /storage/logs and /storage/framework**
+
+  **Giving permissions to /storage/logs and /storage/framework**
   > For Ubuntu users:
     + `chmod 777 -R  storage/logs`
     + `chmod 777 -R  storage/framework`
@@ -23,6 +24,7 @@ It may work with older versions, but it was never tested with any other versions
     If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
     file/folder you want to change permissions for, go to Properties and then Security.
     There you’ll see all users having permissions on that file/folder and what their permissions are.
+
   + `docker exec -it -u 0 laravel composer install`
   + `docker exec -it -u 0 laravel php artisan migrate:install`
   + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
