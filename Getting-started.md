@@ -33,10 +33,11 @@ ___
     everyone.
 ___ 
 + `docker exec -it -u 0 laravel composer install`
++
 + `docker exec -it -u 0 laravel php artisan migrate:install`
 + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
 + `docker exec -it -u 0 laravel php artisan passport:install`
-+ `go to: http://localhost`
+go to: + `http://localhost`
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
