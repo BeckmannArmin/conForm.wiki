@@ -52,6 +52,10 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ## Troubleshooting
 
+Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
+Solution:
+
+Run` php artisan key:generate` to update APP_KEY on .env, then restart the container `docker-compose restart`
 
 
 
