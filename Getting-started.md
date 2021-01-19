@@ -15,8 +15,11 @@ It may work with older versions, but it was never tested with any other versions
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
   + `docker-compose up -d`
+ 
+  ## under Ubuntu systems
   + `chmod 777 -R  storage/logs`
-  + `chmod 777 -R  storage/framework`
+  + `chmod 777 -R  storage/framework`  
+
   + `docker exec -it -u 0 laravel composer install`
   + `docker exec -it -u 0 laravel php artisan migrate:install`
   + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
