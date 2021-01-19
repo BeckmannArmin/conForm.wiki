@@ -14,8 +14,8 @@ It may work with older versions, but it was never tested with any other versions
 
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
-  + `change .env.example_with_docker to .env` 
-  + `docker-compose up -d`
++ `change .env.example_with_docker to .env` 
++ `docker-compose up -d`
 
 ___
 | :exclamation:  Giving permissions to /storage/logs and /storage/framework   |
@@ -32,11 +32,11 @@ ___
     There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
     everyone.
 ___ 
-  + `docker exec -it -u 0 laravel composer install`
-  + `docker exec -it -u 0 laravel php artisan migrate:install`
-  + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
-  + `docker exec -it -u 0 laravel php artisan passport:install`
-  + `go to: http://localhost`
++ `docker exec -it -u 0 laravel composer install`
++ `docker exec -it -u 0 laravel php artisan migrate:install`
++ `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
++ `docker exec -it -u 0 laravel php artisan passport:install`
++ `go to: http://localhost`
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
