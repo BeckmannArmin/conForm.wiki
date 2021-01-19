@@ -16,6 +16,7 @@ It may work with older versions, but it was never tested with any other versions
 + `cd ..\laravel-conForm`
   + `docker-compose up -d`
 
+___
 | :exclamation:  Giving permissions to /storage/logs and /storage/framework   |
 |-----------------------------------------|
 
