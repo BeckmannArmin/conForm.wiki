@@ -37,8 +37,7 @@ ___
 ___ 
 + `docker exec -it -u 0 laravel composer install`
 
-| :exclamation: After installing the dependencies you have to go to Docker and then log into phpmyadmin using the credentials provided in the .env file  
- |
+| :exclamation: Go to Docker and log into phpmyadmin using the credentials provided in the .env file  |
 
 + `docker exec -it -u 0 laravel php artisan migrate:install`
 + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
