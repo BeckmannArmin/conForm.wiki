@@ -18,21 +18,22 @@
 
 `docker exec -it -u 0 laravel php artisan migrate:install`
 
-![](https://imgur.com/a/LhGDoWY)
+![migrate install](https://user-images.githubusercontent.com/40383183/105009320-9d624c00-5a3a-11eb-8342-acf6104b1f2c.jpg)
 
 `docker exec -it -u 0 laravel php artisan migrate:refresh`
 
-![migrate refresh seed](https://imgur.com/a/gsriEHX)
+![migrate refresh seed](https://user-images.githubusercontent.com/40383183/105009326-9f2c0f80-5a3a-11eb-9a2e-f689b7fb4fda.png)
 
 7. Installing Passport
 
 `docker exec -it -u 0 laravel php artisan passport:install`
 
-![passport](https://imgur.com/a/8Wi7Z8O)
+
+![passport](https://user-images.githubusercontent.com/40383183/105009330-a05d3c80-5a3a-11eb-9889-6578c7e8adb3.png)
 
 8. Go to http://localhost or http://PUBLIC_SERVER_IP_ADDRESS
 
-![landing page conForm](https://imgur.com/a/03Non3e)
+![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
 
 
 
