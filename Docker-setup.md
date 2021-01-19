@@ -1,4 +1,5 @@
 # SETUP WITH DOCKER
+**Before you start: Docker is utilizing port 3307 for the MySQL database. If the port is already in use you have to change the default port to something else.**
 1. Unzip the Project in  the path of your choose.
 2. Cd to the folder path of the unzipped project (where the docker-compose.yml file is).
 3. Lets deploy the Project now  with:
