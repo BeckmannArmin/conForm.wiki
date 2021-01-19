@@ -12,11 +12,8 @@ It may work with older versions, but it was never tested with any other versions
 
 #### Setup with Docker
 
-| :exclamation:  Keep in mind that settings in the .env file are only read on start. You may need to restart your docker containers  |
-|-----------------------------------------|
-
-
 If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Docker-setup) section.
+
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
 + `change .env.example_with_docker to .env` 
