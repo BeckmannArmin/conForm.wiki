@@ -60,7 +60,7 @@ Run `php artisan key:generate` to update APP_KEY on .env, then restart the conta
 Problem: Changes to .env file apparently ignored by laravel
 Solution: Restart cluster. Settings in the .env file are only read on start.
 
-$ docker-compose restart
+`docker-compose restart`
 
 
 
