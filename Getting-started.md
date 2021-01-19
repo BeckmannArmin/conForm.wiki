@@ -24,7 +24,7 @@ ___
    ## For Windows users:
 
     If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
-    file/folder you want to change permissions for, go to _Properties_ and then _Security_
+    file/folder you want to change permissions for, go to Properties and then Security
     There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
     everyone.
 ___ 
