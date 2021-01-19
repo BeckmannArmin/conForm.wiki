@@ -18,7 +18,7 @@
 
 `docker exec -it -u 0 laravel php artisan migrate:install`
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/LhGDoWY"  ><a href="//imgur.com/a/LhGDoWY">Migration titles</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://imgur.com/a/LhGDoWY)
 
 `docker exec -it -u 0 laravel php artisan migrate:refresh`
 
