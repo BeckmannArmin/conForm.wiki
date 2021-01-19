@@ -21,8 +21,8 @@ ___
 |-----------------------------------------|
 
    ## For Ubuntu users:
-    `chmod 777 -R  storage/logs`
-    `chmod 777 -R  storage/framework`
+    chmod 777 -R  storage/logs
+    chmod 777 -R  storage/framework
  
    ## For Windows users:
 
