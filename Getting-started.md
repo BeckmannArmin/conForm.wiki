@@ -14,14 +14,14 @@ It may work with older versions, but it was never tested with any other versions
 
 + Setup Docker on your machine and run these commands:
 + `cd ..\conForm`
- + `docker-compose up -d`
- + `chmod 777 -R  storage/logs`
- + `chmod 777 -R  storage/framework`
- + `docker exec -it -u 0 laravel composer install`
- + `docker exec -it -u 0 laravel php artisan migrate:install`
- + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
- + `docker exec -it -u 0 laravel php artisan passport:install`
- + `go to: http://localhost`
+  + `docker-compose up -d`
+  + `chmod 777 -R  storage/logs`
+  + `chmod 777 -R  storage/framework`
+  + `docker exec -it -u 0 laravel composer install`
+  + `docker exec -it -u 0 laravel php artisan migrate:install`
+  + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
+  + `docker exec -it -u 0 laravel php artisan passport:install`
+  + `go to: http://localhost`
 #### Setup without Docker
 
 + Create the MySQL database
