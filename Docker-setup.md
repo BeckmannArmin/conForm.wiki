@@ -50,7 +50,10 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
 
-## Troubleshooting
+# Troubleshooting
+
+| :exclamation:  Keep in mind that settings in the .env file are only read on start. You may need to restart your docker containers  |
+|-----------------------------------------|
 
 * Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
 Solution:
