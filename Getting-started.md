@@ -14,6 +14,7 @@ It may work with older versions, but it was never tested with any other versions
 
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
+  + `change .env.example_with_docker to .env` 
   + `docker-compose up -d`
 
 ___
