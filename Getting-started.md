@@ -27,7 +27,7 @@ It may work with older versions, but it was never tested with any other versions
     file/folder you want to change permissions for, go to _Properties _and then _Security_.
     There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
     everyone.
-
+___ 
   + `docker exec -it -u 0 laravel composer install`
   + `docker exec -it -u 0 laravel php artisan migrate:install`
   + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
