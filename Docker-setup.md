@@ -25,7 +25,7 @@ everyone. It should be under _\laravel-conForm\storage_
 
 6. Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command
 
-
+![phpmyadmin](https://user-images.githubusercontent.com/40383183/105076503-6c5e3780-5a8b-11eb-8e53-25fbd6714fcc.png)
 
 7.	Installing migrations
 
@@ -47,6 +47,10 @@ everyone. It should be under _\laravel-conForm\storage_
 9. Go to http://localhost or http://PUBLIC_SERVER_IP_ADDRESS
 
 ![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
+
+## Troubleshooting
+
+
 
 
 
