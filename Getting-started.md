@@ -13,7 +13,7 @@ It may work with older versions, but it was never tested with any other versions
 #### Setup with Docker
 
 + Setup Docker on your machine and run these commands:
-+ `cd ..\conForm`
++ `cd ..\laravel-conForm`
   + `docker-compose up -d`
   + `chmod 777 -R  storage/logs`
   + `chmod 777 -R  storage/framework`
@@ -31,7 +31,7 @@ A detailed setup guide with docker can be found [here](Docker-setup).
 + Install Node-Dependencies
 
 ```terminal
-cd ..\conForm
+cd ..\laravel-conForm
 npm install
 composer install/update
 php artisan migrate
