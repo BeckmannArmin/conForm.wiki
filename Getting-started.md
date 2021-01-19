@@ -16,6 +16,7 @@ It may work with older versions, but it was never tested with any other versions
 + `cd ..\laravel-conForm`
   + `docker-compose up -d`
 ___
+| :exclamation:  This is very important   |
   **Giving permissions to /storage/logs and /storage/framework**
    ## For Ubuntu users:
     `chmod 777 -R  storage/logs`
@@ -27,6 +28,8 @@ ___
     file/folder you want to change permissions for, go to Properties and then Security
     There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
     everyone.
+|-----------------------------------------|
+
 ___ 
   + `docker exec -it -u 0 laravel composer install`
   + `docker exec -it -u 0 laravel php artisan migrate:install`
