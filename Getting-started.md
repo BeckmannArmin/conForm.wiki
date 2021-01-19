@@ -20,6 +20,7 @@ It may work with older versions, but it was never tested with any other versions
   > For Ubuntu users:
     + `chmod 777 -R  storage/logs`
     + `chmod 777 -R  storage/framework`
+
   > For Windows users:
 
     If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
