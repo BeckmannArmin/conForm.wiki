@@ -37,7 +37,7 @@ ___
 ___ 
 + `docker exec -it -u 0 laravel composer install`
 
-| :exclamation: Go to Docker and log into phpmyadmin using the credentials provided in the .env file  |
+| :exclamation: Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command  |
 |-----------------------------------------|
 
 + `docker exec -it -u 0 laravel php artisan migrate:install`
