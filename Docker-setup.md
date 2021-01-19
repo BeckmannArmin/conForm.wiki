@@ -27,6 +27,8 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ![phpmyadmin](https://user-images.githubusercontent.com/40383183/105076503-6c5e3780-5a8b-11eb-8e53-25fbd6714fcc.png)
 
+![phpadminlogin](https://user-images.githubusercontent.com/40383183/105076566-7f710780-5a8b-11eb-9e07-a7b2bbb6bd9b.png)
+
 7.	Installing migrations
 
 `docker exec -it -u 0 laravel php artisan migrate:install`
