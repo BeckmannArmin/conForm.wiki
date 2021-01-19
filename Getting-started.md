@@ -15,7 +15,7 @@ It may work with older versions, but it was never tested with any other versions
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
   + `docker-compose up -d`
-
+___
   **Giving permissions to /storage/logs and /storage/framework**
    ## For Ubuntu users:
     + `chmod 777 -R  storage/logs`
