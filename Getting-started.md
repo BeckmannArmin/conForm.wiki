@@ -62,6 +62,8 @@ A detailed setup guide with docker can be found [here](Docker-setup).
 ## Setup without Docker (recommended for now)
 
 + Create the MySQL database
++ `cd ..\laravel-conForm`
++ `cp .env.example.without_docker .env`
 ### Edit Configuration-Files:
   ### .env
   #### mysql database
@@ -85,11 +87,9 @@ DB_PASSWORD=
 
 #### Basic stuff
 
-```terminal
-cd ..\laravel-conForm
+```
 npm install
 composer install
-cp .env.example.without_docker .env
 php artisan key:generate
 php artisan migrate
 php artisan passport:install
