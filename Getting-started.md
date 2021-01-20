@@ -7,7 +7,7 @@ This documentation describes how to use conForm and configure it using the Vue C
 + [XAMPP](https://www.apachefriends.org/download.html) Recommended if you want a all-in-one solution with Apache distribution containing MariaDB, PHP (recommended)
 + [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
 > You can check if the installation was a success by running the following commands in the command line:
-`node --version && npm --version`
+`node --version && npm --version` && composer --version
 + [Docker Desktop](https://www.docker.com/products/docker-desktop) for easy setup
 
 It may work with older versions, but it was never tested with any other versions.
