@@ -106,6 +106,7 @@ cd ..\laravel-conForm
 npm install
 composer install
 cp .env.example.without_docker .env
+php artisan key:generate
 php artisan migrate
 php artisan passport:install
 php artisan storage:link
