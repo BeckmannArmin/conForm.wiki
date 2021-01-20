@@ -59,7 +59,7 @@ ___
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
-### Setup without Docker
+## Setup without Docker
 
 + Create the MySQL database
 ## Edit Configuration-Files:
