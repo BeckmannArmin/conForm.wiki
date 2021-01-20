@@ -98,7 +98,8 @@ MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
 [Mailtrap](https://mailtrap.io/how-it-works) documentation is available here.
-+ Install Node-Dependencies
+
++ Basic stuff
 
 ```terminal
 cd ..\laravel-conForm
