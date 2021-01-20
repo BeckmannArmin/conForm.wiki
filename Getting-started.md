@@ -82,24 +82,8 @@ DB_PASSWORD=
 + `DB_USERNAME`, `DB_PASSWORD`: Username & Password of the Database
 + `DB_PORT`: Port the Database is running on. `3306` is the default mysql-port.
 
-#### Mail service
-This example covers the usage with **mailtrap.io**. If you want to use gmail as your main driver you have to update the `.env` file to match your credentials:
-```
-MAIL_USERNAME = your-gmail-username
-MAIL_PASSWORD = your-application-specific-password`
-```
 
-```
-MAIL_MAILER=smtp
-MAIL_HOST=smtp.mailtrap.io
-MAIL_PORT=2525
-MAIL_USERNAME=<your username>
-MAIL_PASSWORD=<your password>
-MAIL_ENCRYPTION=tls
-```
-[Mailtrap](https://mailtrap.io/how-it-works) documentation is available here.
-
-+ Basic stuff
+#### Basic stuff
 
 ```terminal
 cd ..\laravel-conForm
