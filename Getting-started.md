@@ -38,7 +38,7 @@ ___
 + `Right click on Properties and then go to Security`
 + `Grant permission everything for everyone`
 ___ 
-+ `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command`
++ `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
 
 | :exclamation: On the container, run theses commands  |
 |-----------------------------------------|
