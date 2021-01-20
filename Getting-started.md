@@ -4,7 +4,7 @@ This documentation describes how to use conForm and configure it using the Vue C
 ### Requirements
 + [PHP 7.x.x](https://www.php.net/releases/7_4_8.php)
 + [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
-+ [Docker](https://www.docker.com/) for easy setup
++ [Docker Desktop](https://www.docker.com/products/docker-desktop) for easy setup
 
 It may work with older versions, but it was never tested with any other versions.
 
