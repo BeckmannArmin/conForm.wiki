@@ -51,7 +51,7 @@ ___
 + `docker exec -it -u 0 laravel php artisan passport:install`
 + `docker exec -it -u 0 laravel php artisan config:cache`
 
-+ `http://localhost`
++ `http://127.0.0.1/`
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
