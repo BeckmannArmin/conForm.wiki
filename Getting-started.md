@@ -42,6 +42,10 @@ DB_PASSWORD=
 
 #### Basic stuff
 
+### Starting your XAMPP control panel
+
+![xampp-control-panel](https://user-images.githubusercontent.com/40383183/105227111-28d5fd00-5b61-11eb-857c-22f8c4f5c484.png)
+
 + `cd ..\laravel-conForm`
 + `npm install`
 + `composer install`
