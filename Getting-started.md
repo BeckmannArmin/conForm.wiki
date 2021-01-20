@@ -14,7 +14,7 @@ It may work with older versions, but it was never tested with any other versions
 
 ### How to Run
 
-#### Setup with Docker
+## Setup with Docker
 
 If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
 
@@ -59,7 +59,7 @@ ___
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
-#### Setup without Docker
+### Setup without Docker
 
 + Create the MySQL database
 + Install Node-Dependencies
