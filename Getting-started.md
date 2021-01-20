@@ -62,42 +62,6 @@ A detailed setup guide with docker can be found [here](Docker-setup).
 ### Setup without Docker
 
 + Create the MySQL database
-+ Install Node-Dependencies
-
-```terminal
-cd ..\laravel-conForm
-npm install
-composer install
-cp .env.example.without_docker .env
-php artisan migrate
-php artisan passport:install
-php artisan storage:link
-php artisan config:cache
-php artisan serve & npm run watch
-```
-Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
-```
-php artisan migrate --seed
-```
-instead and inserting an admin user into the database by default.
-
-A seeder class only contains one method by default: **run**. This method is called when the **db:seed** Artisan command is executed. Within the run method, you may insert data into your database however you wish. 
-
-```
-public function run()
-    {
-        User::create([
-            'name' => 'Armin',
-            'email' => 'Test@test.com',
-            'password' => bcrypt('password'),
-            'role' => 'adminstrator'
-        ]);
-    }
-```
-
-
-Laravel documentation is available [here](https://laravel.com/docs/8.x)
-
 ## Edit Configuration-Files:
   ## .env
   ### mysql database
@@ -134,6 +98,42 @@ MAIL_PASSWORD=<your password>
 MAIL_ENCRYPTION=tls
 ```
 [Mailtrap](https://mailtrap.io/how-it-works) documentation is available here.
++ Install Node-Dependencies
+
+```terminal
+cd ..\laravel-conForm
+npm install
+composer install
+cp .env.example.without_docker .env
+php artisan migrate
+php artisan passport:install
+php artisan storage:link
+php artisan config:cache
+php artisan serve & npm run watch
+```
+Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
+```
+php artisan migrate --seed
+```
+instead and inserting an admin user into the database by default.
+
+A seeder class only contains one method by default: **run**. This method is called when the **db:seed** Artisan command is executed. Within the run method, you may insert data into your database however you wish. 
+
+```
+public function run()
+    {
+        User::create([
+            'name' => 'Armin',
+            'email' => 'Test@test.com',
+            'password' => bcrypt('password'),
+            'role' => 'adminstrator'
+        ]);
+    }
+```
+
+
+Laravel documentation is available [here](https://laravel.com/docs/8.x)
+
 
 ## Visual Studio Code
 ### Package manager:
