@@ -82,7 +82,7 @@ DB_PASSWORD=
 + `DB_USERNAME`, `DB_PASSWORD`: Username & Password of the Database
 + `DB_PORT`: Port the Database is running on. `3306` is the default mysql-port.
 
-### Mail service
+#### Mail service
 This example covers the usage with **mailtrap.io**. If you want to use gmail as your main driver you have to update the `.env` file to match your credentials:
 ```
 MAIL_USERNAME = your-gmail-username
