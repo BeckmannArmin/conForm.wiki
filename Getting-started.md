@@ -14,11 +14,19 @@ It may work with older versions, but it was never tested with any other versions
 
 # How to Run
 
-## Setup without Docker (recommended for now)
+# Setup without Docker (recommended for now)
 
-+ Create the MySQL database
+## Create the MySQL database
+
+### Start your XAMPP control panel and click on admin in the mysql section, enter your database credentials and add a new database (refer to your .env for correct credentials)
+
+![xampp-control-panel](https://user-images.githubusercontent.com/40383183/105227111-28d5fd00-5b61-11eb-857c-22f8c4f5c484.png)
+
+### 
+
 + `cd ..\laravel-conForm`
 + `cp .env.example.without_docker .env`
+
 ### Edit Configuration-Files:
   ### .env
   #### mysql database
@@ -41,10 +49,6 @@ DB_PASSWORD=
 
 
 #### Basic stuff
-
-### Starting your XAMPP control panel
-
-![xampp-control-panel](https://user-images.githubusercontent.com/40383183/105227111-28d5fd00-5b61-11eb-857c-22f8c4f5c484.png)
 
 + `cd ..\laravel-conForm`
 + `npm install`
