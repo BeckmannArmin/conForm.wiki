@@ -110,7 +110,8 @@ php artisan migrate
 php artisan passport:install
 php artisan storage:link
 php artisan config:cache
-php artisan serve & npm run watch
+npm run watch
+php artisan serve
 ```
 Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
 ```
