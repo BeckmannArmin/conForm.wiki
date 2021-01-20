@@ -37,6 +37,7 @@ ___
 
 + `Right click on \storage\logs and \storage\frameworks, go to Reveal in File Explorer`
 + `Right click on Properties and then go to Security`
++ `Grant permission everything for everyone`
 ___ 
 + `docker exec -it -u 0 laravel composer install`
 
