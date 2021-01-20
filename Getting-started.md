@@ -114,7 +114,7 @@ DB_PASSWORD=
 ```
 + `DB_CONNECTION` : The adapter we are using for our project. By default Laravel queues mysql if no other adapter is specified. You may specify it in your **/config/database.php** file
 + `DB_HOST`: Host of Database. Most likely `localhost`
-+ `DB_NAME`: Name of your Database. If you use our Docker-Image, this will be `conform`
++ `DB_NAME`: Name of your Database. If you use our Docker-Image, this will be `app`
 + `DB_USERNAME`, `DB_PASSWORD`: Username & Password of the Database
 + `DB_PORT`: Port the Database is running on. `3306` is the default mysql-port.
 
