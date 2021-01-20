@@ -87,7 +87,6 @@ DB_PASSWORD=
 
 #### Basic stuff
 
-```
 + `cd ..\laravel-conForm`
 + `npm install`
 + `composer install`
@@ -98,7 +97,8 @@ DB_PASSWORD=
 + `php artisan config:cache`
 + `npm run watch`
 + `php artisan serve`
-```
+
+
 Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
 ```
 php artisan migrate --seed
