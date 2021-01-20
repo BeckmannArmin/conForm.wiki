@@ -14,7 +14,7 @@ It may work with older versions, but it was never tested with any other versions
 
 ### How to Run
 
-## Setup with Docker
+## Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
 
 If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
 
