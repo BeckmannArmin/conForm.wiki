@@ -88,16 +88,16 @@ DB_PASSWORD=
 #### Basic stuff
 
 ```
-cd ..\laravel-conForm
-npm install
-composer install
-php artisan key:generate
-php artisan migrate
-php artisan passport:install
-php artisan storage:link
-php artisan config:cache
-npm run watch
-php artisan serve
++ `cd ..\laravel-conForm`
++ `npm install`
++ `composer install`
++ `php artisan key:generate`
++ `php artisan migrate`
++ `php artisan passport:install`
++ `php artisan storage:link`
++ `php artisan config:cache`
++ `npm run watch`
++ `php artisan serve`
 ```
 Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
 ```
