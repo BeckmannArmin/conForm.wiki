@@ -88,6 +88,7 @@ DB_PASSWORD=
 #### Basic stuff
 
 ```
+cd ..\laravel-conForm
 npm install
 composer install
 php artisan key:generate
