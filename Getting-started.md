@@ -72,6 +72,7 @@ cp .env.example_without_docker .env
 php artisan migrate
 php artisan passport:install
 php artisan storage:link
+php artisan config:cache
 php artisan serve & npm run watch
 ```
 Laravel includes the ability to seed your database with test data using seed classes. So you may want to use
