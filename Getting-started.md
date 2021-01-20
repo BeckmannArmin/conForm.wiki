@@ -12,7 +12,7 @@ It may work with older versions, but it was never tested with any other versions
 
 #### Setup with Docker
 
-If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Docker-setup) section.
+If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
 
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
