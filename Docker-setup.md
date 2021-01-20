@@ -46,6 +46,6 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ![passport](https://user-images.githubusercontent.com/40383183/105009330-a05d3c80-5a3a-11eb-9889-6578c7e8adb3.png)
 
-9. Go to http://localhost or http://PUBLIC_SERVER_IP_ADDRESS
+9. Go to http://127.0.0.1/or http://PUBLIC_SERVER_IP_ADDRESS
 
 ![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
