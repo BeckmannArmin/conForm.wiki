@@ -64,7 +64,7 @@ A detailed setup guide with docker can be found [here](Docker-setup).
 + Create the MySQL database
 + `cd ..\laravel-conForm`
 + `cp .env.example.without_docker .env`
-### Edit Configuration-Files (if you want to use your custom .env):
+### Edit Configuration-Files:
   ### .env
   #### mysql database
 Laravel makes connecting with databases and running queries extremely simple. The database configuration file is `app/config/database.php`.
