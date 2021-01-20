@@ -42,10 +42,11 @@ ___
 
 | :exclamation: Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command  |
 |-----------------------------------------|
-
++ `docker exec -it -u 0 laravel php artisan key:generate`
 + `docker exec -it -u 0 laravel php artisan migrate:install`
 + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
 + `docker exec -it -u 0 laravel php artisan passport:install`
++ `docker exec -it -u 0 laravel php artisan config:cache`
 
 + `http://localhost`
 
