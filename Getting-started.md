@@ -68,6 +68,7 @@ A detailed setup guide with docker can be found [here](Docker-setup).
 cd ..\laravel-conForm
 npm install
 composer install
+cp .env.example_without_docker .env
 php artisan migrate
 php artisan passport:install
 php artisan storage:link
