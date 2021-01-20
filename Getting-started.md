@@ -126,6 +126,7 @@ Laravel documentation is available [here](https://laravel.com/docs/8.x)
 ## Visual Studio Code
 ### Package manager:
 *  Package Manager: [NPM and NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+* Dependency managment: [Composer](https://getcomposer.org/download/) is a tool for dependency management in PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
 
 ### VS Code:
 * [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
