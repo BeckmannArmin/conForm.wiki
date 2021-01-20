@@ -54,7 +54,7 @@ DB_PASSWORD=
 + `npm install`
 + `composer install`
 + `php artisan key:generate`
-+ `php artisan migrate`
++ `php artisan migrate` (refer to the seed section below before migrating)
 + `php artisan passport:install`
 + `php artisan storage:link`
 + `php artisan config:cache`
