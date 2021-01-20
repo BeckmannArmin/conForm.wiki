@@ -3,6 +3,7 @@ This documentation describes how to use conForm and configure it using the Vue C
 # Quick start
 ### Requirements
 + [PHP 7.x.x](https://www.php.net/releases/7_4_8.php)
++ [Composer 1.x.x](https://getcomposer.org/download/)
 + [XAMPP](https://www.apachefriends.org/download.html) Recommended if you want a all-in-one solution with Apache distribution containing MariaDB, PHP (recommended)
 + [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
 > You can check if the installation was a success by running the following commands in the command line:
