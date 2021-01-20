@@ -39,13 +39,13 @@ ___
 + `Grant permission everything for everyone`
 ___ 
 + `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
++ `docker exec -it -u 0 laravel php artisan key:generate --show`
++ `copy the key and add it to your .env in APP_KEY (should be base64:....=)`
 
 | :exclamation: On the container, run theses commands  |
 |-----------------------------------------|
 
 + `docker exec -it -u 0 laravel composer install`
-+ `docker exec -it -u 0 laravel php artisan key:generate --show`
- + `copy the key and add it to your .env in APP_KEY (should be base64:....=)`
 + `docker exec -it -u 0 laravel php artisan migrate:install`
 + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
 + `docker exec -it -u 0 laravel php artisan passport:install`
