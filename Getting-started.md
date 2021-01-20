@@ -44,7 +44,8 @@ ___
 |-----------------------------------------|
 
 + `docker exec -it -u 0 laravel composer install`
-+ `docker exec -it -u 0 laravel php artisan key:generate`
++ `docker exec -it -u 0 laravel php artisan key:generate --show`
++ `copy the key and add it to your .env in APP_KEY`
 + `docker exec -it -u 0 laravel php artisan migrate:install`
 + `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
 + `docker exec -it -u 0 laravel php artisan passport:install`
