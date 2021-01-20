@@ -12,7 +12,7 @@ This documentation describes how to use conForm and configure it using the Vue C
 
 It may work with older versions, but it was never tested with any other versions.
 
-### How to Run
+# How to Run
 
 ## Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
 
