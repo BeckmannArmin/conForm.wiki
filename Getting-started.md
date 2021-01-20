@@ -16,7 +16,7 @@ If you encounter any problems during setting up the application with Docker, che
 
 + Setup Docker on your machine and run these commands:
 + `cd ..\laravel-conForm`
-+ `change .env.example_with_docker to .env` 
++ `cp .env.example_with_docker .env`
 + `docker-compose up -d`
 
 ___
