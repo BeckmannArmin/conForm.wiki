@@ -14,51 +14,6 @@ It may work with older versions, but it was never tested with any other versions
 
 # How to Run
 
-## Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
-
-If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
-
-+ Setup Docker on your machine and run these commands:
-+ `cd ..\laravel-conForm`
-+ `cp .env.example_with_docker .env`
-+ `docker-compose up -d`
-
-___
-| :exclamation:  You have to give permissions to /storage/logs and /storage/framework   |
-|-----------------------------------------|
-
-   ## For Ubuntu users:
-    chmod 777 -R  storage/logs
-    chmod 777 -R  storage/framework
- 
-   ## For Windows users:
-
-    If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
-    file/folder you want to change permissions for, then Properties and then Security
-    There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
-    everyone.
-
-+ `Right click on \storage\logs and \storage\frameworks, go to Reveal in File Explorer`
-+ `Right click on Properties and then go to Security`
-+ `Grant permission everything for everyone`
-___ 
-+ `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
-+ `docker exec -it -u 0 laravel php artisan key:generate --show`
-+ `copy the key and add it to your .env in APP_KEY (should be base64:....=)`
-
-| :exclamation: On the container, run theses commands  |
-|-----------------------------------------|
-
-+ `docker exec -it -u 0 laravel composer install`
-+ `docker exec -it -u 0 laravel php artisan migrate:install`
-+ `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
-+ `docker exec -it -u 0 laravel php artisan passport:install`
-+ `docker exec -it -u 0 laravel php artisan config:cache`
-
-+ `http://127.0.0.1/`
-
-A detailed setup guide with docker can be found [here](Docker-setup).
-
 ## Setup without Docker (recommended for now)
 
 + Create the MySQL database
@@ -122,6 +77,50 @@ public function run()
 
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
+## Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
+
+If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
+
++ Setup Docker on your machine and run these commands:
++ `cd ..\laravel-conForm`
++ `cp .env.example_with_docker .env`
++ `docker-compose up -d`
+
+___
+| :exclamation:  You have to give permissions to /storage/logs and /storage/framework   |
+|-----------------------------------------|
+
+   ## For Ubuntu users:
+    chmod 777 -R  storage/logs
+    chmod 777 -R  storage/framework
+ 
+   ## For Windows users:
+
+    If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
+    file/folder you want to change permissions for, then Properties and then Security
+    There you’ll see all users having permissions on that file/folder and what their permissions are. These folders should be granted everything for 
+    everyone.
+
++ `Right click on \storage\logs and \storage\frameworks, go to Reveal in File Explorer`
++ `Right click on Properties and then go to Security`
++ `Grant permission everything for everyone`
+___ 
++ `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
++ `docker exec -it -u 0 laravel php artisan key:generate --show`
++ `copy the key and add it to your .env in APP_KEY (should be base64:....=)`
+
+| :exclamation: On the container, run theses commands  |
+|-----------------------------------------|
+
++ `docker exec -it -u 0 laravel composer install`
++ `docker exec -it -u 0 laravel php artisan migrate:install`
++ `docker exec -it -u 0 laravel php artisan migrate:refresh --seed`
++ `docker exec -it -u 0 laravel php artisan passport:install`
++ `docker exec -it -u 0 laravel php artisan config:cache`
+
++ `http://127.0.0.1/`
+
+A detailed setup guide with docker can be found [here](Docker-setup).
 
 ## Visual Studio Code
 ### Package manager:
