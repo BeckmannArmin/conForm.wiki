@@ -6,12 +6,12 @@
 
 `docker-compose up -d`
 
-4.1	Giving permissions to storage/logs and storage/framework for Ubuntu users
+4.1.	Giving permissions to storage/logs and storage/framework for Ubuntu users
 
 `chmod 777 -R  storage/logs`
 `chmod 777 -R  storage/framework`
 
-4.2	Giving permissions to storage/logs and storage/framework for Window users
+4.2.	Giving permissions to storage/logs and storage/framework for Window users
 
 If you want to achieve something alike CHMOD (which is a UNIX/Linux command only, used to change file permissions), you need to right-click the 
 file/folder you want to change permissions for, go to _Properties _and then _Security_.
