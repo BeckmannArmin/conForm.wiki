@@ -4,12 +4,12 @@
 `docker-compose down` &
 `docker-compose up -d`
 
-* Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
+* Problem: **RuntimeException: No supported encrypter found. The cipher and / or key length are invalid**.
 > Solution:
 
 Run `php artisan key:generate` to update APP_KEY on .env, then restart the container `docker-compose restart`
 
-* Problem: Changes to .env file apparently ignored by laravel
+* Problem: **Changes to .env file apparently ignored by laravel**
 > Solution: 
 Restart cluster. Settings in the .env file are only read on start: `docker-compose restart`
 
@@ -17,7 +17,8 @@ Restart cluster. Settings in the .env file are only read on start: `docker-compo
 > Put down XAMPP and everything that is not for Docker, then restart the Docker daemon in your Windows control panel.
 After that bring up the containers with `docker-compose up -d`
 
-* Problem: wait-for-it-script detected wrong line ending:
-> In pycharm you can quickly change the line endings by clicking on the letters CRLF at the bottom right of the screen and selecting LF.
+* Problem: **wait-for-it.sh script detected wrong line endings**:
+> In pycharm you can quickly change the line endings by clicking on the letters CRLF at the bottom right of the screen and selecting **LF**.
+It is always recommended to use **LF** over **CRLF**
 Found on [Stackoverflow](https://stackoverflow.com/questions/6473766/syntax-error-near-unexpected-token-in-r)
 
