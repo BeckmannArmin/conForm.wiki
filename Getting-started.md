@@ -15,6 +15,8 @@ It may work with older versions, but it was never tested with any other versions
 
 # Setup without Docker (recommended for now)
 
+If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
+
 ### Create the MySQL database
 
 #### Start your XAMPP control panel and click on admin in the mysql section, enter your database credentials and add a new database (refer to your .env for correct credentials)
