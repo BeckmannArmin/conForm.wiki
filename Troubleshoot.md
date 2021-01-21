@@ -14,3 +14,7 @@ Restart cluster. Settings in the .env file are only read on start: `docker-compo
 > Put down XAMPP and everything that is not for Docker, then restart the Docker daemon in your Windows control panel.
 After that bring up the containers with `docker-compose up -d`
 
+* Problem: wait-for-it-script detected wrong line ending:
+> In pycharm you can quickly change the line endings by clicking on the letters CRLF at the bottom right of the screen and selecting LF.
+Found on [Stackoverflow](https://stackoverflow.com/questions/6473766/syntax-error-near-unexpected-token-in-r)
+
