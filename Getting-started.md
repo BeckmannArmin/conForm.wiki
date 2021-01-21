@@ -7,7 +7,7 @@ This documentation describes how to use conForm and configure it using the Vue C
 + [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
 > You can check if the installation was a success by running the following commands in the command line:
 `node --version && npm --version` && `composer --version`
-+ [Docker Desktop 19.03.13](https://www.docker.com/products/docker-desktop) for easy setup
++ [Docker Desktop 19.03.13](https://www.docker.com/products/docker-desktop)
 
 It may work with older versions, but it was never tested with any other versions.
 
