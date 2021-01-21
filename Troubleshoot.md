@@ -6,7 +6,7 @@
 
 1. Check if XAMPP is running correctly
 2. Check your .env file if your database credentials are correct
-3. Log in into phpmyadmin and make sure that a database with the corresponding name exists.
+3. Log in into phpmyadmin and make sure that a database with the corresponding name exists
 
 ![xampp-control-panel](https://user-images.githubusercontent.com/40383183/105227111-28d5fd00-5b61-11eb-857c-22f8c4f5c484.png)
 
