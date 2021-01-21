@@ -19,7 +19,7 @@ There you’ll see all users having permissions on that file/folder and what the
 everyone. It should be under _\laravel-conForm\storage_
 
 
-5. `Now we have to wait for all containers and packages to install. This takes a while. You can check the status of your installation in the container logs`
+5. Now we have to wait for all containers and packages to install. This takes a while. You can check the status of your installation in the container logs
 
 ![composer_logs](https://user-images.githubusercontent.com/40383183/105344403-29af7300-5be3-11eb-86c8-55fbe701e3f1.png)
 
