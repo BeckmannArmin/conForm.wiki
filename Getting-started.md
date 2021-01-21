@@ -114,7 +114,7 @@ ___
 + `Right click on Properties and then go to Security`
 + `Grant permission everything for everyone`
 ___ 
-+ `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
++ **Before running the next command, make sure to wait until your composer finished downloading and installing the packages - this may take some time depending on your internet connection. You can check the status in the logs of your composer container in Docker**
 + `docker restart setup`
 + `http://127.0.0.1/ or http://localhost`
 
