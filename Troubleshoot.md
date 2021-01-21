@@ -22,5 +22,7 @@ After that bring up the containers with `docker-compose up -d`
 > In pycharm you can quickly change the line endings by clicking on the letters CRLF at the bottom right of the screen and selecting **LF**.
 It is always recommended to use **LF** over **CRLF**.
 
+![script-lf-line-endings](https://user-images.githubusercontent.com/40383183/105346320-b52a0380-5be5-11eb-8a43-d61ba573b7e9.jpg)
+
 Found on [Stackoverflow](https://stackoverflow.com/questions/6473766/syntax-error-near-unexpected-token-in-r)
 
