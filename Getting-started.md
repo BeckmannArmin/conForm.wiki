@@ -15,7 +15,7 @@ It may work with older versions, but it was never tested with any other versions
 
 # Setup without Docker (recommended for now)
 
-If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
+If you encounter any problems during setting up the application without Docker, check out our [Troubleshoot](Troubleshoot) section.
 
 ### Create the MySQL database
 
