@@ -1,4 +1,13 @@
 # Without Docker
+* Problem: **SQLSTATE[HY000] [2002] Could not connect because the target computer refused to connect**
+ **(SQL: select * from information_schema.tables where table_schema = conform and table_name = migrations and table_type = 'BASE TABLE')**
+
+> Solution:
+
+1. Check your .env file if your database credentials are correct
+2. Log in into phpmyadmin and make sure that a database with the corresponding name exists.
+
+
 # Docker
 | :exclamation:  Keep in mind that settings in the .env file are only read on start. You may need to restart your docker containers  |
 |-----------------------------------------|
