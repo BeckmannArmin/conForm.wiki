@@ -85,7 +85,7 @@ public function run()
 
 Laravel documentation is available [here](https://laravel.com/docs/8.x)
 
-## Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
+# Setup with Docker (not recommended at the moment due to problems with WSL2 and Windows I/O)
 
 If you encounter any problems during setting up the application with Docker, check out our [Troubleshoot](Troubleshoot) section.
 
@@ -115,7 +115,7 @@ ___
 ___ 
 + `Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next commands`
 + `docker restart setup`
-+ `http://127.0.0.1/ or https://localhost`
++ `http://127.0.0.1/ or http://localhost`
 
 A detailed setup guide with docker can be found [here](Docker-setup).
 
