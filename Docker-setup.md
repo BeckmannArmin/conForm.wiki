@@ -23,7 +23,20 @@ everyone. It should be under _\laravel-conForm\storage_
 
 ![composer_logs](https://user-images.githubusercontent.com/40383183/105344403-29af7300-5be3-11eb-86c8-55fbe701e3f1.png)
 
+6. After composer installed all packages make sure to run
 
-9. Go to http://127.0.0.1/or http://PUBLIC_SERVER_IP_ADDRESS
+`docker restart setup`
+
+which starts a shell script which is responsible for running all commands which are necessary for Laravel to deploy.
+
+If you look closely you´ll see that the script is executed after a hard coded amount of time - `sleep 40`. That´s because composer may need some time to install all packages - so keep an eye on the composer logs.
+
+
+9. Once this is done you can check the logs of your setup container:
+
+![setup-container-logs](https://user-images.githubusercontent.com/40383183/105344915-dee22b00-5be3-11eb-861a-5d4f7b5ddf53.png)
+
+
+10. Go to http://localhost/ or http://PUBLIC_SERVER_IP_ADDRESS
 
 ![conForm landing](https://user-images.githubusercontent.com/40383183/105009306-9b988880-5a3a-11eb-9da0-e673674a33b7.png)
