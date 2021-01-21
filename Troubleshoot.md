@@ -1,3 +1,5 @@
+# Without Docker
+# Docker
 | :exclamation:  Keep in mind that settings in the .env file are only read on start. You may need to restart your docker containers  |
 |-----------------------------------------|
 
