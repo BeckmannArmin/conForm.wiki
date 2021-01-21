@@ -23,7 +23,7 @@ everyone. It should be under _\laravel-conForm\storage
 
 which starts a shell script which is responsible for running all commands which are necessary for Laravel to deploy.
 
-If you look closely you´ll see that the script is executed after a hard coded amount of time - `sleep 40`. That´s because composer may need some time to install all packages - so keep an eye on the composer logs.
+If you look closely you´ll see that the script is executed after a hard coded amount of time - `sleep 40`. That´s because composer may need some time to install all packages, especially when you have a slow internet connection - so keep an eye on the composer logs.
 
 
 7. Once this is done you can check the logs of your setup container:
