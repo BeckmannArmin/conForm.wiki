@@ -1,6 +1,9 @@
 | :exclamation:  Keep in mind that settings in the .env file are only read on start. You may need to restart your docker containers  |
 |-----------------------------------------|
 
+`docker-compose down`
+`docker-compose up -d`
+
 * Problem: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid.
 > Solution:
 
