@@ -19,32 +19,10 @@ There you’ll see all users having permissions on that file/folder and what the
 everyone. It should be under _\laravel-conForm\storage_
 
 
-5. Installing composer dependencies:
+5. `Now we have to wait for all containers and packages to install. This takes a while. You can check the status of your installation in the container logs`
 
-`docker exec -it -u 0 laravel composer install`
+![composer_logs](https://user-images.githubusercontent.com/40383183/105344370-20260b00-5be3-11eb-8c68-010d83a1bb8f.png)
 
-6. Go to Docker and log into phpmyadmin using the credentials provided in the .env file before running the next command
-
-![phpmyadmin](https://user-images.githubusercontent.com/40383183/105076503-6c5e3780-5a8b-11eb-8e53-25fbd6714fcc.png)
-
-![phpadminlogin](https://user-images.githubusercontent.com/40383183/105076566-7f710780-5a8b-11eb-9e07-a7b2bbb6bd9b.png)
-
-7.	Installing migrations
-
-`docker exec -it -u 0 laravel php artisan migrate:install`
-
-![migrate install](https://user-images.githubusercontent.com/40383183/105009320-9d624c00-5a3a-11eb-8342-acf6104b1f2c.jpg)
-
-`docker exec -it -u 0 laravel php artisan migrate:refresh`
-
-![migrate refresh seed](https://user-images.githubusercontent.com/40383183/105009326-9f2c0f80-5a3a-11eb-9a2e-f689b7fb4fda.png)
-
-8. Installing Passport
-
-`docker exec -it -u 0 laravel php artisan passport:install`
-
-
-![passport](https://user-images.githubusercontent.com/40383183/105009330-a05d3c80-5a3a-11eb-9889-6578c7e8adb3.png)
 
 9. Go to http://127.0.0.1/or http://PUBLIC_SERVER_IP_ADDRESS
 
