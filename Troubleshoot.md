@@ -20,6 +20,7 @@ After that bring up the containers with `docker-compose up -d`
 
 * Problem: **wait-for-it.sh script detected wrong line endings**:
 > In pycharm you can quickly change the line endings by clicking on the letters CRLF at the bottom right of the screen and selecting **LF**.
-It is always recommended to use **LF** over **CRLF**
+It is always recommended to use **LF** over **CRLF**.
+
 Found on [Stackoverflow](https://stackoverflow.com/questions/6473766/syntax-error-near-unexpected-token-in-r)
 
