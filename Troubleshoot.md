@@ -13,8 +13,10 @@
 1. Make sure to use the .env.example.without_docker
 2. `php artisan config:clear`
 3. `php artisan config:cache`
-4. `npm run watch` _will compile your Vue components into raw javascript and overwrite the cached app.js (where the other port may be specified at this point and causes the error)_
-5. `php artisan serve`
+4.1. `npm install`
+4.1. `composer install`
+5. `npm run watch` _will compile your Vue components into raw javascript and overwrite the cached app.js (where the other port may be specified at this point and causes the error)_
+6. `php artisan serve`
 
 * Problem: **SQLSTATE[HY000] [2002] Could not connect because the target computer refused to connect**
  **(SQL: select * from information_schema.tables where table_schema = conform and table_name = migrations and table_type = 'BASE TABLE')**
