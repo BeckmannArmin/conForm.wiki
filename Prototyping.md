@@ -1,3 +1,7 @@
+# Laravel architecture
+
+![laravel-architecture](https://user-images.githubusercontent.com/40383183/105682063-3d641d80-5ef2-11eb-87a9-6df93b9246c8.png)
+
 # Color scheme
 
 ## Light mode
